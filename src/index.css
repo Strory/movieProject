@@ -25,6 +25,7 @@ button {
     font-style: normal;
 }
 
+/* не подтягивается стиль почему то */
 @font-face {
     font-family: "Poppins";
     src: url("./assets/fonts/Poppins-Regular.ttf");
